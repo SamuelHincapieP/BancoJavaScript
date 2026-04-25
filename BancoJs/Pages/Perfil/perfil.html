@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Plata - Perfil</title>
+  <link rel="stylesheet" href="../../estilos.css" />
+  <link rel="stylesheet" href="perfil.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-izq">
+      <a href="../Panel/panel.html" class="btn-volver">←</a>
+      <div class="header-logo">🏦</div>
+      <span class="header-titulo">Mi Perfil</span>
+    </div>
+    <a href="../Index/index.html" class="btn btn-salir">Salir</a>
+  </header>
+
+  <!-- ===== CONTENIDO ===== -->
+  <main class="pagina-contenido-angosta">
+
+    <!-- Banner del perfil con inicial y nombre -->
+    <div class="perfil-banner">
+      <div class="perfil-avatar" id="perfil-avatar">?</div>
+      <div>
+        <p class="perfil-nombre"  id="perfil-nombre">Nombre</p>
+        <p class="perfil-usuario" id="perfil-usuario">@usuario</p>
+      </div>
+    </div>
+
+    <!-- Datos del cliente -->
+    <div class="info-grid">
+
+      <div class="info-item">
+        <p class="info-label">Identificación</p>
+        <p class="info-valor" id="perfil-cedula">—</p>
+      </div>
+
+      <div class="info-item">
+        <p class="info-label">Usuario</p>
+        <p class="info-valor" id="perfil-user">—</p>
+      </div>
+
+      <div class="info-item">
+        <p class="info-label">Celular</p>
+        <p class="info-valor" id="perfil-cel">—</p>
+      </div>
+
+      <div class="info-item">
+        <p class="info-label">Productos</p>
+        <p class="info-valor" id="perfil-cuentas">—</p>
+      </div>
+
+    </div>
+
+    <!-- Formulario cambiar contraseña -->
+    <div class="form-card">
+      <h3>🔐 Cambiar Contraseña</h3>
+      <p class="form-subtitulo">Mantén tu cuenta segura</p>
+
+      <div id="alerta-perfil" class="alerta oculto"></div>
+
+      <div class="campo">
+        <label for="p-antigua">Contraseña actual</label>
+        <input type="password" id="p-antigua" class="input"
+               placeholder="Tu contraseña actual" />
+      </div>
+
+      <div class="campo">
+        <label for="p-nueva">Nueva contraseña</label>
+        <input type="password" id="p-nueva" class="input"
+               placeholder="Mínimo 4 caracteres" />
+      </div>
+
+      <div class="campo">
+        <label for="p-confirmar">Confirmar nueva</label>
+        <input type="password" id="p-confirmar" class="input"
+               placeholder="Repite la nueva contraseña" />
+      </div>
+
+      <button type="button" class="btn btn-primario" id="btn-cambiar">
+        Cambiar Contraseña
+      </button>
+    </div>
+
+  </main>
+
+  <script type="module" src="perfil.js"></script>
+
+</body>
+</html>

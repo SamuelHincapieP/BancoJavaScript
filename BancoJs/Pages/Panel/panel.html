@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Plata - Panel</title>
+  <link rel="stylesheet" href="../../estilos.css" />
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-izq">
+      <div class="header-logo">🏦</div>
+      <span class="header-titulo">Mi Plata</span>
+    </div>
+    <div class="header-der">
+      <!-- El JS rellena el nombre y la inicial -->
+      <a href="../Perfil/perfil.html" class="chip-usuario">
+        <span class="chip-inicial" id="chip-inicial">?</span>
+        <span class="chip-nombre"  id="chip-nombre">Usuario</span>
+      </a>
+      <a href="../Index/index.html" class="btn btn-salir">Salir</a>
+    </div>
+  </header>
+
+  <!-- ===== NAVEGACIÓN ===== -->
+  <nav class="nav-tabs">
+    <a href="../Panel/panel.html"          class="nav-tab activo">🏠 Inicio</a>
+    <a href="../movimientos/movimientos.html" class="nav-tab">↗ Transacciones</a>
+    <a href="../Perfil/perfil.html"         class="nav-tab">👤 Perfil</a>
+  </nav>
+
+  <!-- ===== CONTENIDO ===== -->
+  <main class="pagina-contenido">
+
+    <!-- Saludo con fecha -->
+    <div class="saludo">
+      <h2 id="saludo-texto">👋 Hola!</h2>
+      <p  id="saludo-fecha"></p>
+    </div>
+
+    <!-- Banner de la cuenta activa -->
+    <div class="banner-cuenta">
+      <div class="banner-info">
+        <p class="banner-label"  id="banner-label">Saldo</p>
+        <p class="banner-valor"  id="banner-valor">$ 0</p>
+        <p class="banner-extra"  id="banner-extra"></p>
+        <hr class="banner-linea" />
+        <p class="banner-num-label">Número de cuenta</p>
+        <p class="banner-numero" id="banner-numero">****</p>
+      </div>
+      <span class="banner-icono">💳</span>
+    </div>
+
+    <!-- Mis Productos (tarjetas generadas por JS) -->
+    <div class="seccion">
+      <p class="seccion-titulo">Mis Productos</p>
+      <div class="productos-grid" id="productos-grid">
+        <!-- El JS crea una tarjeta por cada cuenta del cliente -->
+      </div>
+    </div>
+
+    <!-- Acciones rápidas -->
+    <div class="seccion">
+      <p class="seccion-titulo">Acciones Rápidas</p>
+      <div class="acciones-grid">
+
+        <a href="../movimientos/movimientos.html?seccion=consignar"
+           class="accion-btn">
+          <span class="accion-icono">📥</span>
+          <span class="accion-label">Consignar</span>
+        </a>
+
+        <a href="../movimientos/movimientos.html?seccion=retirar"
+           class="accion-btn">
+          <span class="accion-icono">📤</span>
+          <span class="accion-label">Retirar</span>
+        </a>
+
+        <a href="../movimientos/movimientos.html?seccion=transferir"
+           class="accion-btn">
+          <span class="accion-icono">🔄</span>
+          <span class="accion-label">Transferir</span>
+        </a>
+
+        <a href="../movimientos/movimientos.html?seccion=historial"
+           class="accion-btn">
+          <span class="accion-icono">📊</span>
+          <span class="accion-label">Historial</span>
+        </a>
+
+        <a href="../movimientos/movimientos.html?seccion=comprar"
+           class="accion-btn">
+          <span class="accion-icono">🛍️</span>
+          <span class="accion-label">Comprar TC</span>
+        </a>
+
+        <a href="../movimientos/movimientos.html?seccion=pagar"
+           class="accion-btn">
+          <span class="accion-icono">💳</span>
+          <span class="accion-label">Pagar TC</span>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script type="module" src="panel.js"></script>
+
+</body>
+</html>

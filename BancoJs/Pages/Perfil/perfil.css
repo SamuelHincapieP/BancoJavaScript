@@ -1,0 +1,79 @@
+/* Estilos propios de la pantalla de Perfil */
+
+.perfil-banner {
+  background: var(--grad);
+  border-radius: 22px;
+  padding: 28px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: var(--sombra-lg);
+}
+
+.perfil-avatar {
+  width: 68px;
+  height: 68px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.perfil-nombre {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 3px;
+}
+
+.perfil-usuario {
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.62);
+  margin: 0;
+}
+
+/* Grid de datos del cliente */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  background: #ffffff;
+  border: 1.5px solid var(--borde);
+  border-radius: var(--radio-md);
+  padding: 16px;
+}
+
+.info-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--texto3);
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.info-valor {
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--texto1);
+  margin: 0;
+}
+
+.btn-volver {
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .info-grid { grid-template-columns: 1fr; }
+}

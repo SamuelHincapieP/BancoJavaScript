@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Plata - Crear Cuenta</title>
+  <link rel="stylesheet" href="../../estilos.css" />
+  <link rel="stylesheet" href="registro.css" />
+</head>
+<body>
+
+  <div class="auth-fondo">
+    <div class="auth-card">
+
+      <!-- Encabezado -->
+      <div class="auth-cabecera">
+        <div class="auth-logo">🏦</div>
+        <h2>Crear Cuenta</h2>
+        <p>Únete a Mi Plata hoy</p>
+      </div>
+
+      <!-- Alerta -->
+      <div id="alerta-registro" class="alerta oculto"></div>
+
+      <!-- Campos del formulario -->
+      <div class="campo">
+        <label for="reg-cedula">Cédula o Pasaporte *</label>
+        <input type="text" id="reg-cedula" class="input"
+               placeholder="Ej: 1001234567" maxlength="15" />
+      </div>
+
+      <div class="campo">
+        <label for="reg-nombre">Nombre Completo *</label>
+        <input type="text" id="reg-nombre" class="input"
+               placeholder="Ej: Juan Pérez García" />
+      </div>
+
+      <div class="campo">
+        <label for="reg-celular">Celular *</label>
+        <input type="tel" id="reg-celular" class="input"
+               placeholder="Ej: 3001234567" maxlength="10" />
+      </div>
+
+      <div class="campo">
+        <label for="reg-usuario">Usuario único *</label>
+        <input type="text" id="reg-usuario" class="input"
+               placeholder="Ej: juanperez" autocomplete="off" />
+      </div>
+
+      <div class="campo">
+        <label for="reg-contrasena">Contraseña *</label>
+        <div class="input-grupo">
+          <input type="password" id="reg-contrasena" class="input"
+                 placeholder="Mínimo 4 caracteres" />
+          <button type="button" class="btn-ojo" id="btn-ojo">👁️</button>
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="reg-confirmar">Confirmar Contraseña *</label>
+        <input type="password" id="reg-confirmar" class="input"
+               placeholder="Repite tu contraseña" />
+      </div>
+
+      <!-- Botón crear -->
+      <button type="button" class="btn btn-primario btn-completo" id="btn-registrar">
+        Crear Mi Cuenta
+      </button>
+
+      <!-- Links de navegación -->
+      <div class="auth-pie">
+        <p>¿Ya tienes cuenta? <a href="../Iniciar/iniciar.html">Inicia sesión</a></p>
+        <p><a href="../Index/index.html">← Volver al inicio</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module" src="registro.js"></script>
+
+</body>
+</html>

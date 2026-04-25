@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Plata - Iniciar Sesión</title>
+  <link rel="stylesheet" href="../../estilos.css" />
+  <link rel="stylesheet" href="iniciar.css" />
+</head>
+<body>
+
+  <div class="auth-fondo">
+    <div class="auth-card">
+
+      <!-- Encabezado -->
+      <div class="auth-cabecera">
+        <div class="auth-logo">🏦</div>
+        <h2>Iniciar Sesión</h2>
+        <p>Ingresa a tu cuenta Mi Plata</p>
+      </div>
+
+      <!-- Alertas -->
+      <div id="alerta-login"    class="alerta oculto"></div>
+      <div id="alerta-intentos" class="alerta oculto"></div>
+
+      <!-- Campo usuario -->
+      <div class="campo">
+        <label for="login-usuario">Usuario</label>
+        <input type="text" id="login-usuario" class="input"
+               placeholder="Tu nombre de usuario" autocomplete="off" />
+      </div>
+
+      <!-- Campo contraseña con botón de ojo -->
+      <div class="campo">
+        <label for="login-contrasena">Contraseña</label>
+        <div class="input-grupo">
+          <input type="password" id="login-contrasena" class="input"
+                 placeholder="Tu contraseña" />
+          <button type="button" class="btn-ojo" id="btn-ojo">👁️</button>
+        </div>
+      </div>
+
+      <!-- Botón ingresar -->
+      <button type="button" class="btn btn-primario btn-completo" id="btn-ingresar">
+        Ingresar
+      </button>
+
+      <!-- Links de navegación -->
+      <div class="auth-pie">
+        <p>¿No tienes cuenta? <a href="../Registro/registro.html">Regístrate</a></p>
+        <p><a href="../Index/index.html">← Volver al inicio</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module" src="iniciar.js"></script>
+
+</body>
+</html>

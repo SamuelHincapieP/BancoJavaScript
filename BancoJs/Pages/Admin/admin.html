@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Plata - Admin</title>
+  <link rel="stylesheet" href="../../estilos.css" />
+  <link rel="stylesheet" href="admin.css" />
+
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-izq">
+      <a href="../Index/index.html" class="btn-volver">←</a>
+      <div class="header-logo">🏦</div>
+      <span class="header-titulo">⚙️ Panel Administrador</span>
+    </div>
+  </header>
+
+  <!-- ===== CONTENIDO ===== -->
+  <main class="pagina-contenido">
+
+    <!-- Formulario para agregar cliente -->
+    <div class="form-card" style="margin-bottom: 20px;">
+      <h3>➕ Agregar Nuevo Cliente</h3>
+      <p class="form-subtitulo">Registra un usuario en el sistema</p>
+
+      <div id="alerta-admin" class="alerta oculto"></div>
+
+      <div class="admin-grid">
+        <div class="campo">
+          <label for="adm-cedula">Cédula</label>
+          <input type="text" id="adm-cedula" class="input" placeholder="1001234567" />
+        </div>
+        <div class="campo">
+          <label for="adm-nombre">Nombre Completo</label>
+          <input type="text" id="adm-nombre" class="input" placeholder="Juan Pérez" />
+        </div>
+        <div class="campo">
+          <label for="adm-celular">Celular</label>
+          <input type="text" id="adm-celular" class="input" placeholder="3001234567" />
+        </div>
+        <div class="campo">
+          <label for="adm-usuario">Usuario</label>
+          <input type="text" id="adm-usuario" class="input" placeholder="juanperez" />
+        </div>
+        <div class="campo admin-campo-completo">
+          <label for="adm-contrasena">Contraseña</label>
+          <input type="password" id="adm-contrasena" class="input" placeholder="Contraseña inicial" />
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primario" id="btn-crear">
+        Crear Cliente
+      </button>
+    </div>
+
+    <!-- Tabla de clientes registrados -->
+    <div class="form-card tabla-contenedor">
+      <h3>👥 Clientes Registrados (<span id="total-clientes">0</span>)</h3>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Cédula</th>
+            <th>Nombre</th>
+            <th>Usuario</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-cuerpo">
+          <!-- Filas generadas por JS -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script type="module" src="admin.js"></script>
+
+</body>
+</html>
+

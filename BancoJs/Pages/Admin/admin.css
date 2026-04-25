@@ -1,0 +1,123 @@
+/* Estilos propios del Panel Administrador */
+
+/* Grid del formulario: 2 columnas */
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
+/* El campo de contraseña ocupa las 2 columnas */
+.admin-campo-completo {
+  grid-column: 1 / -1;
+}
+
+/* Contenedor con scroll horizontal para la tabla */
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+.tabla-contenedor h3 {
+  margin-bottom: 16px;
+}
+
+/* Tabla de clientes */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla thead tr {
+  border-bottom: 2px solid var(--borde);
+}
+
+.tabla th {
+  padding: 10px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--texto3);
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.tabla tbody tr {
+  border-bottom: 1px solid var(--borde);
+}
+
+.tabla tbody tr:last-child {
+  border-bottom: none;
+}
+
+.tabla td {
+  padding: 11px 10px;
+  font-size: 0.82rem;
+  color: var(--texto1);
+}
+
+/* Badges de estado */
+.badge-activo {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--verde-cl);
+  color: var(--verde);
+}
+
+.badge-bloqueado {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--rojo-cl);
+  color: var(--rojo);
+}
+
+/* Botones dentro de la tabla */
+.tabla-acciones {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-desbloquear {
+  background: var(--verde);
+  border: none;
+  color: #ffffff;
+  padding: 5px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.btn-desbloquear:hover {
+  opacity: 0.85;
+}
+
+.btn-eliminar {
+  background: var(--rojo);
+  border: none;
+  color: #ffffff;
+  padding: 5px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.btn-eliminar:hover {
+  opacity: 0.85;
+}
+
+/* El btn-volver es un <a> en el header */
+.btn-volver {
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .admin-grid           { grid-template-columns: 1fr; }
+  .admin-campo-completo { grid-column: 1; }
+}

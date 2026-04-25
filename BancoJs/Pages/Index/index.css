@@ -1,0 +1,98 @@
+/* Estilos propios de la pantalla de Inicio */
+
+.inicio-fondo {
+  min-height: 100vh;
+  background: linear-gradient(155deg, #0f1035 0%, #1a0f5e 45%, #0b2e6b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.inicio-contenido {
+  text-align: center;
+  max-width: 520px;
+  width: 100%;
+}
+
+.inicio-logo {
+  width: 76px;
+  height: 76px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  margin: 0 auto 20px;
+}
+
+.inicio-titulo {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #93c5fd;
+  margin-bottom: 10px;
+}
+
+.inicio-subtitulo {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 1.05rem;
+  margin-bottom: 40px;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.producto-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.producto-icono {
+  display: block;
+  font-size: 1.9rem;
+  margin-bottom: 8px;
+}
+
+.producto-nombre {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 3px;
+}
+
+.producto-detalle {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.inicio-botones {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* El <a> que actúa como botón necesita quitar la decoración */
+.inicio-botones a {
+  text-decoration: none;
+}
+
+.inicio-admin a {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.25);
+  text-decoration: none;
+}
+
+.inicio-admin a:hover {
+  color: rgba(255, 255, 255, 0.5);
+}
